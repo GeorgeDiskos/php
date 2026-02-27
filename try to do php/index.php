@@ -7,7 +7,7 @@
     <title>Document</title>
 </head>
 <body>
-    <h1>wtf</h1>
+    <h1>hello world</h1>
     <p>hello</p>
 </body>
 </html>
