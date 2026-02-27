@@ -1,34 +1,41 @@
+html {
+    font-size: 16px;
+}
+
+body {
+    font-size: 1rem;
+}
 .main-menu ul li {
-    transition: background-color 0.5s ease; /* Για να αλλάζει ομαλά το φόντο */
+    transition: background-color 0.5s ease; /* για να αλλαζει το bg */
     
     a {
         text-decoration: none;
-        position: relative; /* Απαραίτητο για να "κλειδώσει" η γραμμή πάνω στο κείμενο */
+        position: relative; /* για να παει η γραμμη κατω απο το κειμενο */
         display: inline-block;
-        padding-bottom: 2px; /* Λίγος χώρος για τη γραμμή */
+        padding-bottom: 2px; 
 
-        /* Αυτή είναι η "γραμμή" μας (αόρατη στην αρχή) */
+        /* αρχικη κατασταση της γραμμης */
         &::after {
             content: '';
             position: absolute;
-            width: 0;      /* Ξεκινάει από το μηδέν */
-            height: 2px;   /* Το πάχος της γραμμής */
+            width: 0;      /* στην αρχη αορατη */
+            height: 2px;   
             bottom: 0;
-            left: 50%;       /* Ξεκινάει από την μέση */
+            left: 50%;       /* ξεκιναει απο τη μεση */
             background-color: white;
-            transform: translateX(-50%); /* Εδώ ορίζεις την ταχύτητα της κίνησης */
+            transform: translateX(-50%); 
             transition: width 0.4s ease;
         }
     }
 
-    /* Όταν ακουμπάμε το LI */
+   
     &:hover {
         background-color: rgb(77, 77, 77);
         
         a {
             color: white;
             
-            /* Η γραμμή μεγαλώνει στο 100% */
+            /*μεγαλωνει η γραμμη */
             &::after {
                 width: 100%;
             }

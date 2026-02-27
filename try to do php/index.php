@@ -19,7 +19,7 @@
 <body>
     <header class="flex">
         <div class="flex-10">
-            <img class="height-50 width-50 margin-top-20" src="images/image.jpg" alt="">
+            <img class="height-50 width-50 margin-top-20" src="media/image.jpg" alt="">
         </div>
         <nav class="flex-50 padding-10 main-menu">
             <ul class="flex justify-around height-50 align-center no-decor-list">
