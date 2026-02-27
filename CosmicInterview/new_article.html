@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Δημιουργία Νέου Άρθρου</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>📝 Δημοσίευσε ένα Νέο Άρθρο</h2>
+    <form id="articleForm" onsubmit="submitArticle(event)">
+        <label for="title">📌 Τίτλος:</label>
+        <input type="text" id="title" name="title" required>
+
+        <label for="content">📖 Περιεχόμενο:</label>
+        <textarea id="content" name="content" rows="6" required></textarea>
+
+        <label for="category">📂 Κατηγορία:</label>
+        <select id="category" name="category">
+            <option value="Διάστημα">🚀 Διάστημα</option>
+            <option value="Φύση">🌿 Φύση</option>
+            <option value="Επιστήμη">🔬 Επιστήμη</option>
+            <option value="Τεχνολογία">💡 Τεχνολογία</option>
+        </select>
+
+        <button type="submit">✅ Δημοσίευση Άρθρου</button>
+    </form>
+
+    <div id="successMessage" style="display: none; color: #ffcc66; font-size: 18px; margin-top: 20px;">
+        🎉 Το άρθρο δημοσιεύτηκε επιτυχώς!
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
