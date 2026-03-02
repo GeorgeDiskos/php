@@ -1,0 +1,12 @@
+.button-color-red{
+    background-color: red;
+    border: none;
+    border-radius: 15px;;
+    color:white;
+    height: 400px;
+    width: 400px;
+}
+
+.line{
+    border-top:1px solid black;
+}
