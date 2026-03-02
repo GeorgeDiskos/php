@@ -30,6 +30,10 @@
     <input type="password" id="password" placeholder="Password">
     <button id="login">Log in</button>
     <p id="log-in-message"></p>
+
+
+    <ul id = "my list"></ul>
+    <button id = "li add">Add an li</button>
 </body>
 <script src="script.js"></script>
 </html>

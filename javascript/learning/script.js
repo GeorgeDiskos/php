@@ -28,14 +28,23 @@ document.getElementById("addButton").addEventListener("click", function(){
 document.getElementById("login").addEventListener("click", function(){
     const username = String(document.getElementById("username").value);
     const password = String(document.getElementById("password").value);
+    const loginMessage = document.getElementById("log-in-message");
 
     if(username === "george" && password === "1234"){
-        document.getElementById("log-in-message").textContent = "Log in succes"
-        document.getElementById("log-in-message").style.background = "green"
-        document.getElementById("log-in-message").style.color = "white"
+        loginMessage.textContent = "Log in succes"
+        loginMessage.style.background = "green"
+        loginMessage.style.color = "white"
     }else{
-        document.getElementById("log-in-message").textContent = "Log in failed"
-        document.getElementById("log-in-message").style.background = "red"
-        document.getElementById("log-in-message").style.color = "white"
+        loginMessage.textContent = "Log in failed"
+        loginMessage.style.background = "red"
+        loginMessage.style.color = "white"
     }
+});
+
+document.getElementById("li add").addEventListener("click", function(){
+    const newItem = document.createElement("li");
+    const mylist = document.getElementById("my list");
+
+    newItem.textContent = "new item";
+    mylist.appendChild(newItem);
 });
