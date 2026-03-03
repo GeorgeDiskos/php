@@ -111,6 +111,15 @@ document.getElementById("count").addEventListener("click", function(){
         count  = count + i + " " ;
         document.getElementById("screen3").textContent = count;
     }
+});
 
-    
+const user = {
+    name: "george",
+    email: "george@email.com",
+    points: 150,
+    premium: false
+};
+
+document.getElementById("check-user").addEventListener("click", function(){
+    document.getElementById("object-screen").textContent = user.name;
 });

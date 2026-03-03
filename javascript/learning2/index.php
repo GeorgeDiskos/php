@@ -35,6 +35,10 @@
 
     <input type="submit" id = "count" value = "count">
     <p id = "screen3"></p>
+
+    <p>here will print an object</p>
+    <input type="submit" id = "check-user" value = "print the object">
+    <p id = "object-screen"></p>
 </body>
 <script src="script.js"></script>
 </html>
