@@ -39,7 +39,7 @@ document.getElementById("login").addEventListener("click", function(){
         loginMessage.style.background = "red"
         loginMessage.style.color = "white"
     }
-});
+}); 
 
 document.getElementById("li add").addEventListener("click", function(){
     const newItem = document.createElement("li");
