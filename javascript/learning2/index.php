@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel = "stylesheet" href = "style.css">
     <title>Document</title>
+    <script src="script.js" defer></script>
 </head>
 <body>
     <input type="number" placeholder = "age" id= "input">
@@ -39,6 +40,16 @@
     <p>here will print an object</p>
     <input type="submit" id = "check-user" value = "print the object">
     <p id = "object-screen"></p>
+
+    <p>The car tracker</p>
+    <input type="text" id = "model" placeholder = "Model">
+    <input type="text" id = "km" placeholder = "km">
+    <input type="submit" value = "Submit Car" id = "submitBtn">
+    <div id = "displayArea"></div>
+
+    <input type="number" id = "input" placeholder = "Give the amount">
+    <button type = "button" id = "withdrawEvent">Withdraw</button>
+    <button type = "button" id = "depositEvent">Deposit</button>
+    <p id = "walletStatusMessage"></p>
 </body>
-<script src="script.js"></script>
 </html>

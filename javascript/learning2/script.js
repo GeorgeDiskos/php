@@ -123,3 +123,67 @@ const user = {
 document.getElementById("check-user").addEventListener("click", function(){
     document.getElementById("object-screen").textContent = user.name;
 });
+
+const mycar = {};
+
+document.getElementById("submitBtn").addEventListener("click", function(){
+    const model = String(document.getElementById("model").value);
+    const km = Number(document.getElementById("km").value);
+    let screen = document.getElementById("displayArea");
+    mycar.modelName = model;
+    mycar.kilometers = km;
+
+    if ( km > 10000){
+        mycar.serviceReadey = true;
+    }else  mycar.serviceReadey = false;
+
+    screen.textContent = `Model ${mycar.modelName} had ${mycar.kilometers}km. Service ${mycar.serviceReadey}`;
+});
+
+const ACTIVE = "active";
+const CLOSED = "closed";
+
+const wallet = {
+    owner: "",
+    balance: 100,
+    walletStatus: ACTIVE,
+
+    withDraw(amount){
+        if(amount <= this.balance && this.walletStatus == ACTIVE){
+            this.balance -= amount;
+            return `Transaction Succed: your new balance is ${this.balance}`;
+        }else if (amount > this.balance && this.walletStatus == ACTIVE){
+            return `Transaction Failed: Insufficient Balance. Your Balance is: ${this.balance}`;
+        }else if (this.walletStatus == CLOSED){
+            return `Transaction Failed: Account Inactive`;
+        }
+    },
+
+    amountDeposit(amount){
+        if(this.walletStatus == ACTIVE){
+            this.balance += amount;
+            return `The balance updated successfully. New balance: ${this.balance}`;
+        }else {
+            return `Your account is inactive`;
+        }
+    }
+
+};
+
+document.getElementById("withdrawEvent").addEventListener("click", function(e){
+    e.preventDefault();
+    const withdrawAmount = Number(document.getElementById("input").value);
+    let message =  document.getElementById("walletStatusMessage");
+
+    message.textContent = wallet.withDraw(withdrawAmount);
+    console.log(wallet.balance);
+});
+
+document.getElementById("depositEvent").addEventListener("click", function(e){
+    e.preventDefault();
+    const depositAmount = Number(document.getElementById("input").value);
+    let message =  document.getElementById("walletStatusMessage");
+
+    message.textContent = wallet.amountDeposit(depositAmount);
+    console.log(wallet.balance);
+});
