@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel = "stylesheet" href = "style.css">
     <title>Document</title>
-    <script src="script.js" defer></script>
+    
 </head>
 <body>
     <input type="number" placeholder = "age" id= "input">
@@ -47,9 +47,10 @@
     <input type="submit" value = "Submit Car" id = "submitBtn">
     <div id = "displayArea"></div>
 
-    <input type="number" id = "input" placeholder = "Give the amount">
+    <input type="number" id = "inputmoney" placeholder = "Give the amount">
     <button type = "button" id = "withdrawEvent">Withdraw</button>
     <button type = "button" id = "depositEvent">Deposit</button>
     <p id = "walletStatusMessage"></p>
 </body>
+<script src="scriptforwallet.js"></script>
 </html>

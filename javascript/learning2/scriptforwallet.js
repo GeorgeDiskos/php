@@ -140,27 +140,26 @@ document.getElementById("submitBtn").addEventListener("click", function(){
     screen.textContent = `Model ${mycar.modelName} had ${mycar.kilometers}km. Service ${mycar.serviceReadey}`;
 });
 
-const ACTIVE = "active";
-const CLOSED = "closed";
+
 
 const wallet = {
     owner: "",
     balance: 100,
-    walletStatus: ACTIVE,
+    walletStatus: true,
 
     withDraw(amount){
-        if(amount <= this.balance && this.walletStatus == ACTIVE){
+        if(amount <= this.balance && this.walletStatus === true){
             this.balance -= amount;
             return `Transaction Succed: your new balance is ${this.balance}`;
-        }else if (amount > this.balance && this.walletStatus == ACTIVE){
+        }else if (amount > this.balance && this.walletStatus === true){
             return `Transaction Failed: Insufficient Balance. Your Balance is: ${this.balance}`;
-        }else if (this.walletStatus == CLOSED){
+        }else if (this.walletStatus === false){
             return `Transaction Failed: Account Inactive`;
         }
     },
 
     amountDeposit(amount){
-        if(this.walletStatus == ACTIVE){
+        if(this.walletStatus === true){
             this.balance += amount;
             return `The balance updated successfully. New balance: ${this.balance}`;
         }else {
@@ -171,8 +170,8 @@ const wallet = {
 };
 
 document.getElementById("withdrawEvent").addEventListener("click", function(e){
-    e.preventDefault();
-    const withdrawAmount = Number(document.getElementById("input").value);
+   
+    let withdrawAmount = Number(document.getElementById("inputmoney").value);
     let message =  document.getElementById("walletStatusMessage");
 
     message.textContent = wallet.withDraw(withdrawAmount);
@@ -180,8 +179,8 @@ document.getElementById("withdrawEvent").addEventListener("click", function(e){
 });
 
 document.getElementById("depositEvent").addEventListener("click", function(e){
-    e.preventDefault();
-    const depositAmount = Number(document.getElementById("input").value);
+  
+    let depositAmount = Number(document.getElementById("inputmoney").value);
     let message =  document.getElementById("walletStatusMessage");
 
     message.textContent = wallet.amountDeposit(depositAmount);
