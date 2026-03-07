@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel = "stylesheet" href = "style.css">
+    <title>Document</title>
+</head>
+<body>
+    <p>Thermostat</p>
+    <p>input the temperature here: </p>
+    <input type="number" placeholder = "Give themperature" id = "temperatureInput">
+    <div class="a">
+        <p id = "Screen"></p>
+        <button id = "adjust">Adjust</button>
+    </div>
+    <button id = "switch">Turn On</button>
+
+
+    <p>List View</p>
+    <input type="text" placeholder = "product for shoping list">
+    <button id = "add"></button>
+    <span id = "listView"></span>
+</body>
+<script src="script.js"></script>
+</html>
