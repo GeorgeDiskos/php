@@ -48,7 +48,21 @@ document.getElementById("switch").addEventListener("click", function(){
 });
 
 
-let shopingList = ["bread","eggs","butter"];
+let shopingList = [];
+
+document.getElementById("add").addEventListener("click", function(){
+    const displayPlace = document.getElementById("listView");
+    let input = document.getElementById("input");
+
+    displayPlace.textContent = shopingList;
+
+    shopingList.push(input.value);
+
+
+
+
+
+});
 
 
 
