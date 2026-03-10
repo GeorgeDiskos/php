@@ -15,12 +15,14 @@
         <button id = "adjust">Adjust</button>
     </div>
     <button id = "switch">Turn On</button>
-    <p class = "line">hello</p>
+    <div class = "line">
+        <p></p>
+    </div>
 
     <p>List View</p>
     <input type="text" placeholder = "product for shoping list" id = "input">
     <button id = "add">Add to shopping List</button>
-    < id = "listView"></span>
+    <span id = "listView"></span>
 </body>
 <script src="script.js"></script>
 </html>

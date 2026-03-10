@@ -57,11 +57,6 @@ document.getElementById("add").addEventListener("click", function(){
     displayPlace.textContent = shopingList;
 
     shopingList.push(input.value);
-
-
-
-
-
 });
 
 
