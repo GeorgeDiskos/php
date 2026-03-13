@@ -1,5 +1,5 @@
 <?php 
-    $page_title = 'Hame Page';
+    $page_title = 'Home Page';
 
 ?>
 </body>
