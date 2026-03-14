@@ -1,0 +1,17 @@
+ul {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+}
+
+.menu ul li{
+    padding: 10px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+}
+
