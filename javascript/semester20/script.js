@@ -21,7 +21,7 @@ document.getElementById("check").addEventListener("click", function(){
             agepanel.style.borderRadius = "3px"
             message.style.color = " rgb(255, 0, 0)"
         }else if(age > 70){
-            message.textContent = name + " need to renew their driving license";
+            message.textContent = name + " need to renew their driving licence";
             namepanel.style.border = "3px solid rgb(255, 128, 0)"
             agepanel.style.border = "3px solid rgb(255, 128, 0)"
             namepanel.style.borderRadius = "3px"

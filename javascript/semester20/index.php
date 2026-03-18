@@ -8,7 +8,7 @@
 </head>
 <body>
     <div class="form">
-    <h2>Driving License Age Check</h2>
+    <h2>Driving Licence Age Check</h2>
     <input type="text" placeholder = "Give the Name" id = "name">
     <input type = "number" placeholder = "Give the Age " id = "age">
     <button id = "check">Check</button>
