@@ -8,5 +8,9 @@
 </head>
 <body>
    <div class="header">
-
+        <nav>
+            <a href="">hello1</a>
+            <a href="">hello2</a>
+            <a href="">hello3</a>
+        </nav>
    </div>
