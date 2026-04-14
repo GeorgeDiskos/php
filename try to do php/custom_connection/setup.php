@@ -56,7 +56,6 @@ if($_SERVER['REQUEST_METHOD'] === 'POST'){
         file_put_contents("db/config.php", $config);
 
         header("Location: settings.php");
-        exite();
 
 
     }catch(PDOException $e){

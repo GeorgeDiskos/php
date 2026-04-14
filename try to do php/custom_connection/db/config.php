@@ -1,7 +1,7 @@
 <?php
 
         $host = 'localhost';
-        $db = 'a444';
+        $db = 'database100';
         $user = 'root';
         $pass = '';
         $port = '3308';
