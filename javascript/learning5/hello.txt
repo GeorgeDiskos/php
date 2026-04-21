@@ -1,0 +1,351 @@
+
+
+    // ===============================
+    // 1. UPDATE property
+    // ===============================
+    class Product {
+      constructor(name, price) {
+        this.name  = name;
+        this.price = price;
+      }
+    }
+
+    document.getElementById("btnUpdate").addEventListener("click", function() {
+
+      let p1 = new Product("Laptop", 999);
+
+      let before = "Πριν: " + p1.name + " - " + p1.price + "€";
+
+      // αλλαγή property απευθείας
+      p1.price = 799;
+      p1.name  = "Laptop Pro";
+
+      let after = "Μετά: " + p1.name + " - " + p1.price + "€";
+
+      document.getElementById("updateResult").textContent =
+        before + " | " + after;
+
+    });
+
+    // ===============================
+    // 2. DELETE από array
+    // ===============================
+    class Product2 {
+      constructor(name, price) {
+        this.name  = name;
+        this.price = price;
+      }
+      show() { return this.name + " - " + this.price + "€"; }
+    }
+
+    document.getElementById("btnDelete").addEventListener("click", function() {
+
+      let cart = [];
+      cart.push(new Product2("Laptop",   999));
+      cart.push(new Product2("Mouse",     29));
+      cart.push(new Product2("Keyboard",  79));
+
+      let before = cart.map(function(p) { return p.show(); }).join(" | ");
+
+      // βρες το index του Mouse και αφαίρεσέ το με splice
+      for (let i = 0; i < cart.length; i++) {
+        if (cart[i].name === "Mouse") {
+          cart.splice(i, 1);
+          break;
+        }
+      }
+
+      let after = cart.map(function(p) { return p.show(); }).join(" | ");
+
+      document.getElementById("deleteResult").textContent =
+        "Πριν: " + before + " | Μετά: " + after;
+
+    });
+
+    // ===============================
+    // 3. UPDATE μέσω method
+    // ===============================
+    class Product3 {
+      constructor(name, price) {
+        this.name  = name;
+        this.price = price;
+      }
+
+      updatePrice(newPrice) {
+        this.price = newPrice;
+      }
+
+      show() { return this.name + " - " + this.price + "€"; }
+    }
+
+    document.getElementById("btnUpdateMethod").addEventListener("click", function() {
+
+      let p1 = new Product3("Monitor", 349);
+
+      let before = "Πριν: " + p1.show();
+
+      p1.updatePrice(299);
+
+      let after = "Μετά: " + p1.show();
+
+      document.getElementById("updateMethodResult").textContent =
+        before + " | " + after;
+
+    });
+
+    // ===============================
+    // 4. EXTENDS
+    // ===============================
+    class Vehicle {
+      constructor(brand, speed) {
+        this.brand = brand;
+        this.speed = speed;
+      }
+      show() {
+        return this.brand + " - " + this.speed + "km/h";
+      }
+    }
+
+    class Car extends Vehicle {
+      constructor(brand, speed, doors) {
+        super(brand, speed);   // καλεί τον constructor του Vehicle
+        this.doors = doors;
+      }
+    }
+
+    document.getElementById("btnExtends").addEventListener("click", function() {
+
+      let c1 = new Car("Toyota", 180, 4);
+
+      document.getElementById("extendsResult").textContent =
+        c1.show() + " | Πόρτες: " + c1.doors;
+
+    });
+
+    // ===============================
+    // 5. SUPER - override method
+    // ===============================
+    class Vehicle2 {
+      constructor(brand, speed) {
+        this.brand = brand;
+        this.speed = speed;
+      }
+      show() {
+        return this.brand + " - " + this.speed + "km/h";
+      }
+    }
+
+    class ElectricCar extends Vehicle2 {
+      constructor(brand, speed, battery) {
+        super(brand, speed);
+        this.battery = battery;
+      }
+      show() {
+        return super.show() + " | Battery: " + this.battery + "kWh";
+      }
+    }
+
+    document.getElementById("btnSuper").addEventListener("click", function() {
+
+      let e1 = new ElectricCar("Tesla", 250, 100);
+
+      document.getElementById("superResult").textContent = e1.show();
+
+    });
+
+    // ===============================
+    // 6. STATIC
+    // ===============================
+    class Product4 {
+      constructor(name, price) {
+        this.name  = name;
+        this.price = price;
+      }
+
+      static compare(p1, p2) {
+        if (p1.price < p2.price) return p1.name + " είναι φθηνότερο";
+        if (p1.price > p2.price) return p2.name + " είναι φθηνότερο";
+        return "Ίδια τιμή";
+      }
+    }
+
+    document.getElementById("btnStatic").addEventListener("click", function() {
+
+      let a = new Product4("Laptop", 999);
+      let b = new Product4("Mouse",   29);
+
+      // καλείται από την class, όχι από object
+      let result = Product4.compare(a, b);
+
+      document.getElementById("staticResult").textContent = result;
+
+    });
+
+    // ===============================
+    // 7. GETTER / SETTER
+    // ===============================
+    class Product5 {
+      constructor(name, price) {
+        this.name   = name;
+        this._price = price;
+      }
+
+      get price() {
+        return this._price;
+      }
+
+      set price(value) {
+        if (value < 0) return;
+        this._price = value;
+      }
+    }
+
+    document.getElementById("btnGetter").addEventListener("click", function() {
+
+      let p1 = new Product5("Laptop", 999);
+
+      let r1 = "Αρχική: " + p1.price;
+
+      p1.price = 799;
+      let r2 = "Μετά αλλαγή σε 799: " + p1.price;
+
+      p1.price = -50;
+      let r3 = "Μετά αλλαγή σε -50: " + p1.price + " (δεν άλλαξε)";
+
+      document.getElementById("getterResult").textContent =
+        r1 + " | " + r2 + " | " + r3;
+
+    });
+
+    // ===============================
+    // 8. PRIVATE FIELDS
+    // ===============================
+    class BankAccount {
+      #balance = 0;
+
+      constructor(owner, initialBalance) {
+        this.owner  = owner;
+        this.#balance = initialBalance;
+      }
+
+      deposit(amount) {
+        if (amount > 0) this.#balance += amount;
+      }
+
+      withdraw(amount) {
+        if (amount > this.#balance) return "Ανεπαρκές υπόλοιπο";
+        this.#balance -= amount;
+        return "OK";
+      }
+
+      getBalance() {
+        return this.owner + ": " + this.#balance + "€";
+      }
+    }
+
+    document.getElementById("btnPrivate").addEventListener("click", function() {
+
+      let acc = new BankAccount("Νίκος", 500);
+
+      let r1 = acc.getBalance();
+
+      acc.deposit(200);
+      let r2 = "Κατάθεση 200€ → " + acc.getBalance();
+
+      acc.withdraw(100);
+      let r3 = "Ανάληψη 100€ → " + acc.getBalance();
+
+      let r4 = acc.withdraw(1000);
+      let r5 = "Ανάληψη 1000€ → " + r4;
+
+      document.getElementById("privateResult").textContent =
+        r1 + " | " + r2 + " | " + r3 + " | " + r5;
+
+    });
+
+ 
+  /*
+  class Product {
+  constructor(name, price) {
+    this.name  = name;
+    this.price = price;
+  }
+
+  static findCheapest(products) {
+    let cheapest = products[0];
+    for (let i = 1; i < products.length; i++) {
+      if (products[i].price < cheapest.price) {
+        cheapest = products[i];
+      }
+    }
+    return cheapest.name + " - " + cheapest.price + "€";
+  }
+}
+
+let all = [];
+all.push(new Product("Laptop",     999));
+all.push(new Product("Mouse",       29));
+all.push(new Product("Monitor",    349));
+all.push(new Product("Keyboard",    79));
+
+Product.findCheapest(all);  // "Mouse - 29€"
+------------------------------------------------------
+
+class Product {
+  constructor(name, price) {
+    this.name   = name;
+    this._price = price;
+  }
+
+  get price() {
+    return this._price;
+  }
+
+  set price(value) {
+    if (value < 0) {
+      return;  // αρνητική τιμή → αγνοείται
+    }
+    this._price = value;
+  }
+}
+
+let p1 = new Product("Laptop", 999);
+p1.price = 799;   // 799
+p1.price = -50;   // αγνοείται, μένει 799
+p1.price;         // 799
+
+--------------------------------------------------
+class BankAccount {
+  #balance = 0;
+
+  constructor(owner, initialBalance) {
+    this.owner    = owner;
+    this.#balance = initialBalance;
+  }
+
+  deposit(amount) {
+    if (amount <= 0) return "Μη έγκυρο ποσό";
+    this.#balance += amount;
+    return "Κατάθεση OK";
+  }
+
+  withdraw(amount) {
+    if (amount <= 0)             return "Μη έγκυρο ποσό";
+    if (amount > this.#balance)  return "Ανεπαρκές υπόλοιπο";
+    this.#balance -= amount;
+    return "Ανάληψη OK";
+  }
+
+  getBalance() {
+    return this.owner + ": " + this.#balance + "€";
+  }
+}
+
+let acc = new BankAccount("Νίκος", 500);
+acc.deposit(200);       // "Κατάθεση OK"    → balance: 700
+acc.withdraw(100);      // "Ανάληψη OK"     → balance: 600
+acc.withdraw(1000);     // "Ανεπαρκές υπόλοιπο" → balance: 600
+acc.#balance = 99999;   // SyntaxError — δεν επιτρέπεται
+acc.getBalance();       // "Νίκος: 600€"
+*/
+ 
