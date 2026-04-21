@@ -347,5 +347,173 @@ acc.withdraw(100);      // "Ανάληψη OK"     → balance: 600
 acc.withdraw(1000);     // "Ανεπαρκές υπόλοιπο" → balance: 600
 acc.#balance = 99999;   // SyntaxError — δεν επιτρέπεται
 acc.getBalance();       // "Νίκος: 600€"
+
+
+
+
+    // ===============================
+    // 1. length
+    // ===============================
+    document.getElementById("btnLength").addEventListener("click", function() {
+
+      let name = "Gaming Laptop";
+
+      document.getElementById("lengthResult").textContent =
+        "'" + name + "' length: " + name.length;
+
+    });
+
+    // ===============================
+    // 2. toUpperCase / toLowerCase
+    // ===============================
+    document.getElementById("btnCase").addEventListener("click", function() {
+
+      let name = "Gaming Laptop";
+
+      document.getElementById("caseResult").textContent =
+        "Upper: " + name.toUpperCase() + " | Lower: " + name.toLowerCase();
+
+    });
+
+    // ===============================
+    // 3. trim()
+    // ===============================
+    document.getElementById("btnTrim").addEventListener("click", function() {
+
+      let input = "   Gaming Laptop   ";
+
+      document.getElementById("trimResult").textContent =
+        "Πριν: '" + input + "' | Μετά: '" + input.trim() + "'";
+
+    });
+
+    // ===============================
+    // 4. includes()
+    // ===============================
+    document.getElementById("btnIncludes").addEventListener("click", function() {
+
+      let name = "Gaming Laptop";
+
+      document.getElementById("includesResult").textContent =
+        "includes('Laptop'): " + name.includes("Laptop") +
+        " | includes('Mouse'): " + name.includes("Mouse");
+
+    });
+
+    // ===============================
+    // 5. indexOf()
+    // ===============================
+    document.getElementById("btnIndexOf").addEventListener("click", function() {
+
+      let name = "Gaming Laptop";
+
+      document.getElementById("indexOfResult").textContent =
+        "indexOf('Laptop'): " + name.indexOf("Laptop") +
+        " | indexOf('Mouse'): " + name.indexOf("Mouse");
+
+    });
+
+    // ===============================
+    // 6. replace()
+    // ===============================
+    document.getElementById("btnReplace").addEventListener("click", function() {
+
+      let name = "Gaming Laptop";
+
+      document.getElementById("replaceResult").textContent =
+        name.replace("Gaming", "Pro");
+
+    });
+
+    // ===============================
+    // 7. split()
+    // ===============================
+    document.getElementById("btnSplit").addEventListener("click", function() {
+
+      let csv = "Laptop,Mouse,Keyboard,Monitor";
+
+      let arr = csv.split(",");
+
+      document.getElementById("splitResult").textContent =
+        "String: " + csv + " | Array: " + arr + " | arr[0]: " + arr[0];
+
+    });
+
+    // ===============================
+    // 8. slice() σε string
+    // ===============================
+    document.getElementById("btnSlice").addEventListener("click", function() {
+
+      let name = "Gaming Laptop";
+
+      document.getElementById("sliceResult").textContent =
+        "slice(0,6): " + name.slice(0, 6) +
+        " | slice(7): " + name.slice(7);
+
+    });
+
+    // ===============================
+    // 9. Math.round / floor / ceil
+    // ===============================
+    document.getElementById("btnRound").addEventListener("click", function() {
+
+      let n = 4.6;
+
+      document.getElementById("roundResult").textContent =
+        "n = " + n +
+        " | round: " + Math.round(n) +
+        " | floor: " + Math.floor(n) +
+        " | ceil: "  + Math.ceil(n);
+
+    });
+
+    // ===============================
+    // 10. Math.min / Math.max
+    // ===============================
+    document.getElementById("btnMinMax").addEventListener("click", function() {
+
+      let prices = [999, 29, 79, 349, 149];
+
+      document.getElementById("minMaxResult").textContent =
+        "Prices: " + prices +
+        " | min: " + Math.min(...prices) +
+        " | max: " + Math.max(...prices);
+
+    });
+
+
+
+    // ===============================
+    // 11. toFixed() Προσοχή επιστρέφει string όχι number..
+	//	let fixed = Number(price.toFixed(2));  // το κάνεις πάλι number
+    // ===============================
+    document.getElementById("btnFixed").addEventListener("click", function() {
+
+      let price = 19.9876;
+
+      document.getElementById("fixedResult").textContent =
+        "Αρχικό: " + price +
+        " | toFixed(2): " + price.toFixed(2);
+
+    });
+
+    // ===============================
+    // 12. Number() / parseInt() / parseFloat()
+    // ===============================
+    document.getElementById("btnParse").addEventListener("click", function() {
+
+      let str = "42.75px";
+
+      document.getElementById("parseResult").textContent =
+        "String: '" + str + "'" +
+        " | Number(): "     + Number("42.75") +
+        " | parseInt(): "   + parseInt(str) +
+        " | parseFloat(): " + parseFloat(str);
+
+    });
+
+  
+
+
 */
  
