@@ -1,0 +1,27 @@
+.bigflex{
+    display:flex;
+    flex-direction: row;
+}
+
+.loginflex{
+    display:flex;
+    flex-direction: column;
+    padding-left:30px;
+    padding-right:30px;
+}
+
+.center{
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+input,.createaccountbtn{
+    margin-top:10px;
+    margin-bottom: 10px;
+}
+
+.lefttext{
+    
+}
