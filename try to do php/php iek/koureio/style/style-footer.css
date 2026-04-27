@@ -1,0 +1,52 @@
+.footer-items{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.map{
+    height: 250px;
+    width:500px;
+    padding:75px;
+    
+}
+
+.media-icon{
+    height:30px;
+    width:30px;
+    margin-left:15px;
+}
+
+.mainicon-footer{
+    border-right:1px solid black;
+    height: 150px;
+    width: 150px;
+    
+    padding-right:50px;
+    padding-top: 50px;
+    padding-bottom:50px;
+}
+
+.col3{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-left:1px solid black;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    padding-left:50px;
+}
+
+.follow{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+
+
+
+

@@ -1,0 +1,82 @@
+.mainicon{
+    height: 150px;
+    width: 150px;
+    margin-top:10px;
+}
+
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+nav ul{
+    list-style: none;
+    align-items: center;
+   
+    
+}
+
+li a{
+    text-decoration: none;
+    color:black;
+    transition: 0.5s;
+    
+}
+
+.header-flex{
+    display: flex;
+    flex-direction: row;
+}
+
+.center{
+    justify-content: center;
+    align-items: center;
+}
+
+li{
+    margin-left:30px;
+    margin-right:30px;
+    padding:15px;
+    transition: 0.5s;
+}
+
+.bg{
+    background-color: black;
+    color:white;
+}
+
+.searchicon{
+    height: 15px;
+    width: 15px;
+    cursor: pointer;
+}
+
+.search-bar{
+    margin-left:30px;
+}
+
+.media-icon{
+    height:30px;
+    width:30px;
+    margin-left:15px;
+}
+
+li:hover{
+    background-color: black;
+   a{color:white};
+   a{transition:3s};
+   
+   border-radius: 10px;
+}
+
+
+header{
+    
+    background-color:rgb(255, 231, 144);
+    padding-top:0;
+    margin-top: 0;
+}
+
+body{
+    height: 100%;
+    width: 100%;
+}
