@@ -1,9 +1,17 @@
+footer{
+    
+   background-color:rgb(255, 231, 144);
+
+}
+
 .footer-items{
     display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: center;
 }
+
+
 
 .map{
     height: 250px;
@@ -26,6 +34,9 @@
     padding-right:50px;
     padding-top: 50px;
     padding-bottom:50px;
+    
+   
+
 }
 
 .col3{

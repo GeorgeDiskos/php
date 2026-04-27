@@ -10,7 +10,7 @@
 <body>
     <header class="headerbg">
         <div class="header-flex center">
-            <img class="mainicon" src="assets/images/companymainicon.jpg" alt="icon.jpg">
+            <img class="mainicon" src="assets/images/companymainicon.png" alt="icon.jpg">
 
             <nav class = "">
                 <ul class="header-flex">
@@ -26,7 +26,7 @@
         </div>
         <div class="followus header-flex center">
             <span>Follow us:</span>
-            <img class="media-icon" src="assets/images/instagram-icon.jpg" alt="instagram">
+            <img class="media-icon" src="assets/images/instagram-icon.png" alt="instagram">
             <img class="media-icon" src="assets/images/facebook.png" alt="facebook">
             <img class="media-icon" src="assets/images/pinterest.png" alt="facebook">
         </div>

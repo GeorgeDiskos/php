@@ -62,7 +62,7 @@ li{
 
 li:hover{
     background-color: black;
-   a{color:white};
+   a{color:rgb(255, 231, 144)};
    a{transition:3s};
    
    border-radius: 10px;
@@ -80,3 +80,11 @@ body{
     height: 100%;
     width: 100%;
 }
+
+.followus{
+    padding-top: 10px;
+    padding-bottom:10px;
+    background-color: black;
+    span{color:rgb(255, 231, 144)};
+}
+
