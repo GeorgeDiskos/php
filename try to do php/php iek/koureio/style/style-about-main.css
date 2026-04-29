@@ -1,0 +1,27 @@
+.flex-about{
+    display:flex;
+    flex-direction:row;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+.col-1{
+   
+    margin:15px;
+    border-right: 1px solid black;
+    padding-right: 15px;
+}
+
+.inside{
+    border-radius: 10px;
+    width: 500px;
+    height: 400px;
+}
+
+.col-2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}

@@ -1,86 +1,123 @@
 .mainicon{
-    height: 150px;
-    width: 150px;
-    margin-top:10px;
+ height: 150px;
+ width: 150px;
+ margin-top:10px;
+ transition: 0.5s;
 }
+
 
 body{
-    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+ font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
 }
+
 
 nav ul{
-    list-style: none;
-    align-items: center;
+ list-style: none;
+align-items: center;
 }
+
 
 li a{
-    text-decoration: none;
-    color:black;
-    transition: 0.1s;
+text-decoration: none;
+ color:black;
+transition: 0.1s;
+position: relative;
+padding-bottom: 3px;
 }
+
 
 .header-flex{
-    display: flex;
-    flex-direction: row;
+     display: flex;
+flex-direction: row;
 }
+
 
 .center{
-    justify-content: center;
-    align-items: center;
+ justify-content: center;
+align-items: center;
 }
+
 
 li{
-    margin-left:30px;
-    margin-right:30px;
-    padding:15px;
-    transition: 0.3s;
-    
+ margin-left:30px;
+ margin-right:30px;
+ padding:15px;
+ transition: 0.3s;
+ 
 }
+
 
 .bg{
-    background-color: black;
-    color:white;
+ background-color: black;
+ color:white;
 }
+
 
 .searchicon{
-    height: 15px;
-    width: 15px;
-    cursor: pointer;
+ height: 15px;
+ width: 15px;
+ cursor: pointer;
 }
+
 
 .search-bar{
-    margin-left:30px;
+ margin-left:30px;
 }
+
 
 .media-icon{
-    height:30px;
-    width:30px;
-    margin-left:15px;
+ height:30px;
+ width:30px;
+ margin-left:15px;
+ filter: grayscale(1) invert(1);
+ transition: 0.5s;
 }
 
-li:hover{
-    background-color: black;
-    a{color:rgb(255, 231, 144)};
-    border-radius: 5px;
-    
-}
+
 
 
 header{
     background-color:rgb(255, 231, 144);
     padding-top:0;
     margin-top: 0;
+    position: sticky;
+    top:0;
+    z-index: 1000;
 }
 
+
 body{
-    height: 100%;
-    width: 100%;
+    margin:0;
 }
 
 .followus{
-    padding-top: 10px;
-    padding-bottom:10px;
+ padding-top: 10px;
+  padding-bottom:10px;
+ background-color: black;
+ span{color:rgb(255, 231, 144)};
+}
+
+nav ul li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
     background-color: black;
-    span{color:rgb(255, 231, 144)};
+    transition: width 0.3s ease;
+}
+
+.media-icon:hover {
+    filter: none;
+    transform: translateY(-3px);
+}
+
+.mainicon:hover {
+    transform: scale(1.05); 
+}
+
+nav ul li a:hover::after {
+    width: 100%;
 }
 

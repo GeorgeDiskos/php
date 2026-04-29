@@ -11,17 +11,16 @@
 ?>
 
 <main>
+   
+    <?php if ($aboutview): ?>
     <div class="flex-about">
-        <?php if ($aboutview): ?>
-            <div class="col-1">
-                <h2><?php echo $aboutview['title']; ?></h2>
-                <p><?php echo $aboutview['content']; ?></p>
-            </div>
-            <div class="col-2">
-
-            </div>
-        <?php else: ?>
-            <p>Δεν υπάρχει περιεχόμενο ακόμα.</p>
+        <div class="col-1">
+            <img class="inside" src="assets/images/inside.jpg" alt="Our place">
+        </div>
+        <div class="col-2">
+            <h2 class="about-us-title"><?php echo $aboutview['title']; ?></h2>
+            <p class="about-us-text"><?php echo $aboutview['content']; ?></p>
+        </div>
         <?php endif; ?>
     </div>
 </main>

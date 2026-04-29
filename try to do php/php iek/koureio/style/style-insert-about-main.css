@@ -29,20 +29,21 @@
     font-family: inherit;
     font-size: 1rem;
     transition: border-color 0.3s ease;
-    box-sizing: border-box; /* Για να μην ξεφεύγουν από τα όρια */
+    box-sizing: border-box;
+    background-color: rgb(255, 255, 255);
 }
 
 
 .flex-form-insert-about input:focus,
 .flex-form-insert-about textarea:focus {
     outline: none;
-    border-color: rgb(255, 231, 144); 
+    border-color: rgb(0, 0, 0); 
 }
 
 
 .flex-form-insert-about button {
-    background-color: rgb(255, 231, 144);
-    color: black;
+    background-color:rgb(0, 0, 0);
+    color: rgb(255, 231, 144);
     padding: 15px;
     border: none;
     border-radius: 5px;
@@ -54,7 +55,7 @@
 }
 
 .flex-form-insert-about button:hover {
-    background-color:black;
+    background-color:rgb(0, 0, 0);
     color:rgb(255, 231, 144);
     letter-spacing: 1px;
 }
