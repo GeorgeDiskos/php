@@ -64,13 +64,10 @@ li:hover{
     background-color: black;
    a{color:rgb(255, 231, 144)};
    a{transition:3s};
-   
-   border-radius: 10px;
 }
 
 
 header{
-    
     background-color:rgb(255, 231, 144);
     padding-top:0;
     margin-top: 0;

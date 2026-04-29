@@ -14,9 +14,9 @@
 
             <nav class = "">
                 <ul class="header-flex">
-                    <li><a href="/../koureio/index.php">Home Page</a></li>
-                    <li><a href="/../koureio/about.php">About</a></li>
-                    <li><a href="/../koureio/contact.php">Contact</a></li>
+                    <li><a href="index.php">Home Page</a></li>
+                    <li><a href="about.php">About</a></li>
+                    <li><a href="contact.php">Contact</a></li>
                 </ul>
             </nav>
             <div class="search">
