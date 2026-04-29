@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel = "stylesheet" href = "style/style-header.css">
     <link rel = "stylesheet" href = "style/style-footer.css">
+    <link rel = "stylesheet" href = "style/style-insert-about-main.css">
+    <link rel = "stylesheet" href = "style/style-about-main.css">
     <title>Document</title>
 </head>
 <body>
@@ -14,7 +16,7 @@
 
             <nav class = "">
                 <ul class="header-flex">
-                    <li><a href="index.php">Home Page</a></li>
+                    <li><a href="index.php" data-text="HOME">Home Page</a></li>
                     <li><a href="about.php">About</a></li>
                     <li><a href="contact.php">Contact</a></li>
                 </ul>

@@ -1,0 +1,68 @@
+.flex-form-insert-about {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: rgb(255, 231, 144);
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.flex-form-insert-about label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #333;
+    font-size: 1.1rem;
+}
+
+
+.flex-form-insert-about input[type="text"],
+.flex-form-insert-about textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+    box-sizing: border-box; /* Για να μην ξεφεύγουν από τα όρια */
+}
+
+
+.flex-form-insert-about input:focus,
+.flex-form-insert-about textarea:focus {
+    outline: none;
+    border-color: rgb(255, 231, 144); 
+}
+
+
+.flex-form-insert-about button {
+    background-color: rgb(255, 231, 144);
+    color: black;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    text-transform: uppercase;
+}
+
+.flex-form-insert-about button:hover {
+    background-color:black;
+    color:rgb(255, 231, 144);
+    letter-spacing: 1px;
+}
+
+
+.flex-form-insert-about textarea {
+    resize: vertical; 
+    min-height: 100px;
+}
+
+
