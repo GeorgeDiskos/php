@@ -1,7 +1,11 @@
 <?php require_once 'db/config.php'; ?>
+
 <?php 
 
     if($_SERVER['REQUEST_METHOD']=== 'POST'){
+        $sql1 = "DELETE FROM about"; 
+        $stmt1 = $conn->prepare($sql1);
+        $stmt1->execute();
         $title = $_POST['title'];
         $content = $_POST['content'];
 

@@ -7,6 +7,8 @@
     <link rel = "stylesheet" href = "style/style-footer.css">
     <link rel = "stylesheet" href = "style/style-insert-about-main.css">
     <link rel = "stylesheet" href = "style/style-about-main.css">
+    <link rel = "stylesheet" href = "style/index-main.css">
+    <link rel = "stylesheet" href = "style/contact-main.css">
     <title>Document</title>
 </head>
 <body>

@@ -81,6 +81,58 @@ footer{
 }
 
 
+@media screen and (max-width: 850px) {
+    .footer-items {
+        flex-direction: column; 
+        padding: 40px 20px;
+        gap: 30px;
+    }
+
+   
+    .line {
+        display: none; 
+    }
+
+    .mainicon-footer {
+        padding: 0;
+        height: 120px;
+        width: 120px;
+    }
+
+    .map {
+        width: 100%; 
+        max-width: 500px; 
+        height: 220px;
+        margin: 0 auto;
+    }
+
+    .col3 {
+        border-left: none;
+        padding: 20px 0 0 0;
+        width: 100%;
+        border-top: 1px solid rgba(0,0,0,0.1);
+    }
+
+    .follow {
+        margin-bottom: 20px;
+    }
+
+    
+    .map:hover, .mainicon-footer:hover {
+        transform: none;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .mainicon-footer {
+        height: 100px;
+        width: 100px;
+    }
+    
+    .map {
+        height: 180px;
+    }
+}
 
 
 
