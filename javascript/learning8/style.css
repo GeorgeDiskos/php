@@ -1,0 +1,11 @@
+.box{
+    background-color: brown;
+    color: blanchedalmond;
+    padding: 30px;
+    align-items: flex-start;
+    border-radius: 15px;
+}
+
+.flex{
+    display: flex;
+}
