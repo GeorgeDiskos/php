@@ -4,10 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?php echo $page_title ?></title>
+    
 </head>
 <body>
     <header>
-        <h2>
-            header
-        </h2>
+        <nav id = "main_nav">
+            <ul>
+                <li>Home</li>
+                <li>Write Article</li>
+                
+            </ul>
+        </nav>
     </header>
