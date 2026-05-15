@@ -13,3 +13,5 @@ create table articles(
     FOREIGN KEY (category) REFERENCES articles_categories (id)
 );
 
+
+
