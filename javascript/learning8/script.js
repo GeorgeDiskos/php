@@ -87,3 +87,13 @@ $("#show").on("click", function(){
 $("#toggle").on("click", function(){
     $("#paragraph2").toggle();
 })
+
+
+document.getElementById("send").addEventListener("click",function(){
+    email = document.getElementById("email").value;
+
+    if (!email.includes("@") || !email.includes(".")) {
+        document.getElementById("errormail").textContent = "Σφάλμα: Έλεγξε το email";
+        
+      }
+})

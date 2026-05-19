@@ -57,8 +57,9 @@
         <label for="name">name</label>
         <input type="text" id = "name" name = "name">
         <label for="email">email</label>
-        <input type="text" id = "email" name = "email">
+        <input type="" id = "email" name = "email">
         <input type="submit" name = "submit" id = "send">
+        <p id = "error" class = "errormessage"></p>
     </form>
 
 </body>

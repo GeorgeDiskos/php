@@ -35,7 +35,7 @@ if (empty($name) || empty($email)) {
 }
 
 
-$name  = mysqli_real_escape_string($conn, $name);
+$name  = mysqli_real_escape_string($conn, $name);//διωχνει ολα τα συμβολα για προστασια απο πιθανον uqeries για κλοπη δεδομενων
 $email = mysqli_real_escape_string($conn, $email);
 
 $sql = "INSERT INTO users (name, email) VALUES ('$name', '$email')";
