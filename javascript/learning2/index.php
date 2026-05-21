@@ -17,7 +17,7 @@
     <p id = "grade result"></p>
 
     <input type="text" placeholder = "Username" id= "username">
-    <input type="number" placeholder = "Password" id= "password">
+    <input type="password" placeholder = "Password" id= "password">
     <input type="submit" id = "check log in" value = "Log in" >
     <p id = "result log in"></p>
 

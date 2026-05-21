@@ -35,6 +35,9 @@
     <input type="number" placeholder = "Password" id= "password">
     <input type="submit" id = "check log in" value = "Log in" >
     <p id = "result log in"></p>
+
+    <ul id = "my list"></ul>
+    <button id = "li add">add li in ul</button>
 </body>
 <script src="script.js"></script>
 </html>

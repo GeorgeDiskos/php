@@ -93,11 +93,11 @@ document.getElementById("verify").addEventListener("click", function(){
     const answer = Number(document.getElementById("answer").value);
 
     if (answer != ""){
-    if(answer == 2){
-        document.getElementById("screen2").textContent = "you are human";
-    }else{
-        document.getElementById("screen2").textContent = "access denied";
-    }
+        if(answer == 2){
+            document.getElementById("screen2").textContent = "you are human";
+        }else{
+            document.getElementById("screen2").textContent = "access denied";
+        }
     }else{
         document.getElementById("screen2").textContent = "give an anwer";
     }

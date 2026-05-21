@@ -49,28 +49,25 @@ document.getElementById("lenghtUsage").addEventListener("click", function() {
     let output = "";
 
     for (let i = 0 ; i < fruits.length ; i++){
-        output = names[i]  + " ";
+        output = fruits[i]  + " ";
     }
 
     document.getElementById("lenghtUsageDisplay").textContent = output;
 });
 
+
 let names = [];
 
-document.getElementById("push").addEventListener("click" , function(){
+document.getElementById("push").addEventListener("click", function() {
     let name = document.getElementById("insertName").value;
 
-    names.push(names);
+    names.push(name);
 
-    let output = "";
-
-    for(let i = 0 ; i < names.length ; i++){
-        output = output + names[i] + " ";
-    }
-
-     document.getElementById("pushPopView").textContent = output;
+    let screen = document.createElement("p");
+    document.getElementById("pushPopView").appendChild(screen);
+    screen.textContent = names[0];
+    
 });
-
 document.getElementById("pop").addEventListener("click" , function(){
     names.pop();
 
