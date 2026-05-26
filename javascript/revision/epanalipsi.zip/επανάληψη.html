@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <title>Επανάληψη JavaScript</title>
+</head>
+<body>
+
+  <h1>Επανάληψη JavaScript</h1>
+
+  <!-- 1. String — length -->
+  <h2>1. String — length</h2>
+  <p>Γράψε κάτι στο input. Εμφάνισε πόσοι χαρακτήρες έχουν γραφτεί και το string σε κεφαλαία.</p>
+  <input id="input1" type="text" placeholder="Γράψε κάτι">
+  <button id="btn1">Εκτέλεση</button>
+  <p id="result1"></p>
+
+  <!-- 2. String — includes -->
+  <h2>2. String — includes</h2>
+  <p>Γράψε μια πρόταση. Έλεγξε αν περιέχει τη λέξη <strong>"hello"</strong> και εμφάνισε true ή false.</p>
+  <input id="input2" type="text" placeholder="Γράψε πρόταση">
+  <button id="btn2">Εκτέλεση</button>
+  <p id="result2"></p>
+
+  <!-- 3. Array — min, max, sum -->
+  <h2>3. Array — min, max, άθροισμα</h2>
+  <p>Έχεις τον πίνακα: <strong>[12, 5, 28, 3, 45, 7, 19]</strong><br>
+  Βρες και εμφάνισε τον μικρότερο, τον μεγαλύτερο και το άθροισμα.</p>
+  <button id="btn3">Εκτέλεση</button>
+  <p id="result3"></p>
+
+  <!-- 4. Array — sort, splice, push -->
+  <h2>4. Array — sort, splice, push</h2>
+  <p>Έχεις τον πίνακα: <strong>["Γιάννης", "Μαρία", "Ελένη", "Κώστας"]</strong><br>
+  1. Ταξινόμησέ τον αλφαβητικά<br>
+  2. Αφαίρεσε το 2ο στοιχείο με splice<br>
+  3. Πρόσθεσε το "Νίκος" στο τέλος<br>
+  Εμφάνισε το array μετά από κάθε βήμα.</p>
+  <button id="btn4">Εκτέλεση</button>
+  <p id="result4"></p>
+
+  <!-- 5. Function — μεγαλύτερος αριθμός -->
+  <h2>5. Function — μεγαλύτερος αριθμός</h2>
+  <p>Φτιάξε function <strong>getMax(a, b)</strong> που επιστρέφει τον μεγαλύτερο από δύο αριθμούς.<br>
+  Δοκίμασέ την με: getMax(10, 25) και getMax(99, 3)</p>
+  <button id="btn5">Εκτέλεση</button>
+  <p id="result5"></p>
+
+  <!-- 6. Object με for...in -->
+  <h2>6. Object με for...in</h2>
+  <p>Έχεις το object: <strong>{ brand: "Toyota", model: "Corolla", year: 2022, color: "Μαύρο" }</strong><br>
+  Εμφάνισε όλα τα properties και τις τιμές τους με for...in loop.</p>
+  <button id="btn6">Εκτέλεση</button>
+  <p id="result6"></p>
+
+  <!-- 7. Array objects — filter -->
+  <h2>7. Array objects — filter</h2>
+  <p>Έχεις τα προϊόντα:<br>
+  <strong>Laptop 999€, Mouse 29€, Monitor 349€, Keyboard 79€</strong><br>
+  Εμφάνισε μόνο αυτά που κοστίζουν πάνω από 100€.</p>
+  <button id="btn7">Εκτέλεση</button>
+  <p id="result7"></p>
+
+  <!-- 8. Class με constructor + method -->
+  <h2>8. Class — constructor + method</h2>
+  <p>Φτιάξε class <strong>Animal</strong> με properties: name, sound<br>
+  και method <strong>speak()</strong> που επιστρέφει: "[name] κάνει [sound]"<br>
+  Φτιάξε 3 objects: Σκύλος/Γαβ, Γάτα/Νιάου, Αγελάδα/Μου</p>
+  <button id="btn8">Εκτέλεση</button>
+  <p id="result8"></p>
+
+  <!-- 9. Array από classes -->
+  <h2>9. Array από Classes</h2>
+  <p>Φτιάξε class <strong>Product</strong> με properties: name, price<br>
+  και method <strong>show()</strong> που επιστρέφει: "[name] - [price]€"<br>
+  Φτιάξε array με 3 products και εμφάνισέ τα όλα με for loop.</p>
+  <button id="btn9">Εκτέλεση</button>
+  <p id="result9"></p>
+
+  <!-- 10. Τυχαίο χρώμα background -->
+  <h2>10. Τυχαίο χρώμα background</h2>
+  <p>Κάθε φορά που πατάς το κουμπί το background της σελίδας αλλάζει σε τυχαίο χρώμα.<br>
+  Hint: Math.random() δίνει αριθμό από 0.0 έως 0.999<br>
+  Χρησιμοποίησε: Math.floor(Math.random() * 16777215).toString(16) για hex χρώμα</p>
+  <button id="btn10">Άλλαξε χρώμα</button>
+
+  <!-- 11. Live μέτρημα χαρακτήρων -->
+  <h2>11. Live μέτρημα χαρακτήρων</h2>
+  <p>Καθώς γράφεις εμφάνισε πόσοι χαρακτήρες έχουν γραφτεί (π.χ. "5 / 20").<br>
+  Αν ξεπεράσουν τους 20 → το κείμενο γίνεται κόκκινο.</p>
+  <input id="input11" type="text" placeholder="Γράψε κάτι (max 20)">
+  <p id="result11"></p>
+
+  <!-- 12. try/catch + throw -->
+  <h2>12. try/catch + throw</h2>
+  <p>Φτιάξε function <strong>divide(a, b)</strong> που διαιρεί δύο αριθμούς.<br>
+  Αν το b είναι 0 → throw new Error("Διαίρεση με μηδέν")<br>
+  Χρησιμοποίησε try/catch για να εμφανίσεις το αποτέλεσμα ή το σφάλμα.</p>
+  <input id="num12a" type="number" placeholder="Αριθμητής">
+  <input id="num12b" type="number" placeholder="Παρονομαστής">
+  <button id="btn12">Διαίρεση</button>
+  <p id="result12"></p>
+
+  <!-- 13. Form Validation -->
+  <h2>13. Form Validation</h2>
+  <p>Form με: Όνομα (min 2 χαρακτήρες), Email (πρέπει να έχει @ και .), Ηλικία (18-99)<br>
+  Live validation με input event σε κάθε πεδίο.<br>
+  Στο submit: αν όλα σωστά → "✔ Επιτυχής υποβολή!", αλλιώς εμφάνισε ποιο πεδίο έχει πρόβλημα.</p>
+  <form id="form13">
+    <input id="name13"  type="text"   placeholder="Όνομα"><br><br>
+    <input id="email13" type="text"   placeholder="Email"><br><br>
+    <input id="age13"   type="number" placeholder="Ηλικία"><br><br>
+    <button type="submit">Υποβολή</button>
+  </form>
+  <p id="nameError13"  style="color:red;"></p>
+  <p id="emailError13" style="color:red;"></p>
+  <p id="ageError13"   style="color:red;"></p>
+  <p id="result13"></p>
+
+  <!-- 14. Fetch -->
+  <h2>14. Fetch — Φόρτωσε χρήστες</h2>
+  <p>Κάνε fetch από το URL: <strong>https://jsonplaceholder.typicode.com/users</strong><br>
+  Εμφάνισε τα ονόματα και τα emails όλων των χρηστών σε λίστα.</p>
+  <button id="btn14">Φόρτωσε χρήστες</button>
+  <ul id="result14"></ul>
+
+  <script>
+
+    // ===============================
+    // 1. String — length
+    // ===============================
+    document.getElementById("btn1").addEventListener("click", function() {
+      let value = document.getElementById("input1").value;
+      document.getElementById("result1").textContent =
+        "Χαρακτήρες: " + value.length + " | Κεφαλαία: " + value.toUpperCase();
+    });
+
+    // ===============================
+    // 2. String — includes
+    // ===============================
+    document.getElementById("btn2").addEventListener("click", function() {
+      let value = document.getElementById("input2").value;
+      document.getElementById("result2").textContent =
+        "Περιέχει 'hello': " + value.includes("hello");
+    });
+
+    // ===============================
+    // 3. Array — min, max, sum
+    // ===============================
+    document.getElementById("btn3").addEventListener("click", function() {
+      let numbers = [12, 5, 28, 3, 45, 7, 19];
+      let min = Math.min(...numbers);
+      let max = Math.max(...numbers);
+      let sum = numbers.reduce(function(total, n) { return total + n; }, 0);
+      document.getElementById("result3").textContent =
+        "Min: " + min + " | Max: " + max + " | Άθροισμα: " + sum;
+    });
+
+    // ===============================
+    // 4. Array — sort, splice, push
+    // ===============================
+    document.getElementById("btn4").addEventListener("click", function() {
+      let names = ["Γιάννης", "Μαρία", "Ελένη", "Κώστας"];
+      names.sort();
+      let after_sort   = names.join(", ");
+      names.splice(1, 1);
+      let after_splice = names.join(", ");
+      names.push("Νίκος");
+      let after_push   = names.join(", ");
+      document.getElementById("result4").textContent =
+        "Sort: " + after_sort +
+        " | Splice: " + after_splice +
+        " | Push: " + after_push;
+    });
+
+    // ===============================
+    // 5. Function — μεγαλύτερος αριθμός
+    // ===============================
+    function getMax(a, b) {
+      if (a > b) return a;
+      return b;
+    }
+
+    document.getElementById("btn5").addEventListener("click", function() {
+      document.getElementById("result5").textContent =
+        "getMax(10, 25) = " + getMax(10, 25) +
+        " | getMax(99, 3) = " + getMax(99, 3);
+    });
+
+    // ===============================
+    // 6. Object με for...in
+    // ===============================
+    document.getElementById("btn6").addEventListener("click", function() {
+      let car = { brand: "Toyota", model: "Corolla", year: 2022, color: "Μαύρο" };
+      let output = "";
+      for (let key in car) {
+        output += key + ": " + car[key] + " | ";
+      }
+      document.getElementById("result6").textContent = output;
+    });
+
+    // ===============================
+    // 7. Array objects — filter
+    // ===============================
+    document.getElementById("btn7").addEventListener("click", function() {
+      let products = [
+        { name: "Laptop",   price: 999 },
+        { name: "Mouse",    price: 29  },
+        { name: "Monitor",  price: 349 },
+        { name: "Keyboard", price: 79  }
+      ];
+      let expensive = products.filter(function(p) { return p.price > 100; });
+      let output = expensive.map(function(p) {
+        return p.name + " " + p.price + "€";
+      }).join(" | ");
+      document.getElementById("result7").textContent = "Πάνω από 100€: " + output;
+    });
+
+    // ===============================
+    // 8. Class — constructor + method
+    // ===============================
+    class Animal {
+      constructor(name, sound) {
+        this.name  = name;
+        this.sound = sound;
+      }
+      speak() {
+        return this.name + " κάνει " + this.sound;
+      }
+    }
+
+    document.getElementById("btn8").addEventListener("click", function() {
+      let animals = [];
+      animals.push(new Animal("Σκύλος",  "Γαβ"));
+      animals.push(new Animal("Γάτα",    "Νιάου"));
+      animals.push(new Animal("Αγελάδα", "Μου"));
+      let output = "";
+      for (let i = 0; i < animals.length; i++) {
+        output += animals[i].speak() + " | ";
+      }
+      document.getElementById("result8").textContent = output;
+    });
+
+    // ===============================
+    // 9. Array από classes
+    // ===============================
+    class Product {
+      constructor(name, price) {
+        this.name  = name;
+        this.price = price;
+      }
+      show() {
+        return this.name + " - " + this.price + "€";
+      }
+    }
+
+    document.getElementById("btn9").addEventListener("click", function() {
+      let cart = [];
+      cart.push(new Product("Laptop",   999));
+      cart.push(new Product("Mouse",     29));
+      cart.push(new Product("Keyboard",  79));
+      let output = "";
+      for (let i = 0; i < cart.length; i++) {
+        output += cart[i].show() + " | ";
+      }
+      document.getElementById("result9").textContent = output;
+    });
+
+    // ===============================
+    // 10. Τυχαίο χρώμα background
+    // ===============================
+    document.getElementById("btn10").addEventListener("click", function() {
+      let color = "#" + Math.floor(Math.random() * 16777215).toString(16);
+      document.body.style.background = color;
+    });
+
+    // ===============================
+    // 11. Live μέτρημα χαρακτήρων
+    // ===============================
+    document.getElementById("input11").addEventListener("input", function() {
+      let value = document.getElementById("input11").value;
+      let p     = document.getElementById("result11");
+      p.textContent = value.length + " / 20";
+      if (value.length > 20) {
+        p.style.color = "red";
+      } else {
+        p.style.color = "black";
+      }
+    });
+
+    // ===============================
+    // 12. try/catch + throw
+    // ===============================
+    function divide(a, b) {
+      if (b === 0) throw new Error("Διαίρεση με μηδέν");
+      return a / b;
+    }
+
+    document.getElementById("btn12").addEventListener("click", function() {
+      try {
+        let a      = Number(document.getElementById("num12a").value);
+        let b      = Number(document.getElementById("num12b").value);
+        let result = divide(a, b);
+        document.getElementById("result12").textContent = "Αποτέλεσμα: " + result;
+      } catch (error) {
+        document.getElementById("result12").textContent = "Σφάλμα: " + error.message;
+      }
+    });
+
+    // ===============================
+    // 13. Form Validation
+    // ===============================
+    document.getElementById("name13").addEventListener("input", function() {
+      let value = document.getElementById("name13").value.trim();
+      document.getElementById("nameError13").textContent =
+        value.length < 2 ? "Τουλάχιστον 2 χαρακτήρες" : "";
+    });
+
+    document.getElementById("email13").addEventListener("input", function() {
+      let value = document.getElementById("email13").value.trim();
+      document.getElementById("emailError13").textContent =
+        (!value.includes("@") || !value.includes(".")) ? "Μη έγκυρο email" : "";
+    });
+
+    document.getElementById("age13").addEventListener("input", function() {
+      let value = Number(document.getElementById("age13").value);
+      document.getElementById("ageError13").textContent =
+        (value < 18 || value > 99) ? "Ηλικία 18-99" : "";
+    });
+
+    document.getElementById("form13").addEventListener("submit", function(event) {
+      event.preventDefault();
+      let name  = document.getElementById("name13").value.trim();
+      let email = document.getElementById("email13").value.trim();
+      let age   = Number(document.getElementById("age13").value);
+      if (name.length < 2) {
+        document.getElementById("result13").textContent = "Σφάλμα: Έλεγξε το όνομα";
+        return;
+      }
+      if (!email.includes("@") || !email.includes(".")) {
+        document.getElementById("result13").textContent = "Σφάλμα: Έλεγξε το email";
+        return;
+      }
+      if (age < 18 || age > 99) {
+        document.getElementById("result13").textContent = "Σφάλμα: Έλεγξε την ηλικία";
+        return;
+      }
+      document.getElementById("result13").textContent = "✔ Επιτυχής υποβολή!";
+    });
+
+    // ===============================
+    // 14. Fetch
+    // ===============================
+    document.getElementById("btn14").addEventListener("click", function() {
+      fetch("https://jsonplaceholder.typicode.com/users")
+        .then(function(response) {
+          return response.json();
+        })
+        .then(function(data) {
+          let list = document.getElementById("result14");
+          list.innerHTML = "";
+          for (let i = 0; i < data.length; i++) {
+            let li = document.createElement("li");
+            li.textContent = data[i].name + " - " + data[i].email;
+            list.appendChild(li);
+          }
+        })
+        .catch(function(error) {
+          document.getElementById("result14").textContent =
+            "Σφάλμα: " + error.message;
+        });
+    });
+
+  </script>
+
+</body>
+</html>
