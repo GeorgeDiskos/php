@@ -18,5 +18,6 @@ document.getElementById("submit").addEventListener("click",function(){
     let department = document.getElementById("department").value;
     let emp1 = new Employee(name,department);
 
-    document.getElementById("screen").textContent = "employee created";
+
+    document.getElementById("screen").textContent = "New user added Name: "+ emp1.name + " department: " + emp1.department;
 })
