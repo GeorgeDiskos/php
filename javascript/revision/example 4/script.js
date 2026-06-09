@@ -21,4 +21,7 @@ document.getElementById("check").addEventListener("click",function(){
 
 
         })
+
+        let randombg = "#" + Math.floor(Math.random()*10000).toString(16);
+        document.body.style.background = randombg;
 })
