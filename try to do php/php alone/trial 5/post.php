@@ -12,7 +12,7 @@
 
     $stmt = $conn->prepare($sql);
 
-    $stmt->bi
+    $stmt->bindParam()
 
   }
 
