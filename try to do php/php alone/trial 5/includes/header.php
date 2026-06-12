@@ -7,5 +7,10 @@
 </head>
 <body>
     <header>
-        
+        <nav>
+            <ul>
+                <li><a href="../index.php">home</a></li>
+                <li><a href="../view.php">home</a></li>
+            </ul>
+        </nav>
     </header>
