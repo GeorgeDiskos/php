@@ -11,7 +11,7 @@
         $stmt->execute();
 
         //step 3 fetch
-        $books = $stmt->fetchAll(PDO::FETCH_ASSOC);
+         $books = $stmt->fetchAll(PDO::FETCH_ASSOC);   
 
     ?>
     <main>
